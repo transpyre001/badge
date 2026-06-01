@@ -4,8 +4,8 @@
   "description": "A comprehensive collection of GitHub achievement badges",
   "main": "README.md",
   "scripts": {
-    "start": "node server.js",
-    "build": "npm run badges:generate",
+    "start": "node init && node server.js",
+    "build": "node init && npm run badges:generate",
     "badges:generate": "node generate-badges.js"
   },
   "keywords": [
